@@ -1,0 +1,15 @@
+{
+  "additional_simulation_scenarios": 84,
+  "baseline_commit": "e73d961ae6403bb3f6d87f7c6cbf1b9b6139d9cb",
+  "changed_original_files": [],
+  "complete_revision_matrix": true,
+  "deterministic_reproduction_checked": true,
+  "evaluation_cells": 25,
+  "evaluation_fit_seconds": 171.965,
+  "maximum_csv_rounding_error": 4.981015599980765e-13,
+  "metric_rows_recomputed": 3745,
+  "original_files_checked": 102,
+  "paired_comparison_rows_recomputed": 1275,
+  "split_assignments_checked": true,
+  "stability_cells": 13
+}

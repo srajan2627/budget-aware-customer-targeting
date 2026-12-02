@@ -1,0 +1,10 @@
+dataset,outcome,model,fraction_all_action_scores_zero,fraction_no_positive_score,unique_best_scores,best_score_sd,caveat
+hillstrom,conversion,response_logistic,0,0,11499,0.00721931645276,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+hillstrom,conversion,t_logistic,0,0.00109375,11499,0.00481342148264,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+hillstrom,conversion,response_tree,0,0,13,0.00783340999893,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+hillstrom,conversion,t_tree,0,0.083984375,39,0.00762760900838,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+hillstrom,conversion,s_learner,0.3753125,0.472890625,18,0.00934473357182,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+hillstrom,conversion,class_transformation,0,0.1865625,11499,0.0132067989363,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+hillstrom,conversion,dr_learner,0,0.014375,8,0.00579554080104,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+hillstrom,conversion,causal_forest,0,0,9289,0.00307894434062,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+hillstrom,conversion,ensemble,0,0.00265625,11499,0.00476816305891,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.

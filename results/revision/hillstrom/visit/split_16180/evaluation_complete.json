@@ -1,0 +1,21 @@
+{
+  "code_sha256": {
+    "__init__.py": "dbeb7e1b3e83ab6bb43d115a89ab57888b95f7519b0e2043dbd0a34f68d4e5c3",
+    "common.py": "0b26cdba507c69d16cb9c235375aa74ee8db2d818acb9d6f5882816ac9363d08",
+    "data.py": "3365afe24e253e14c4a52dd57d43ecad668eded28c70eb05fe0c99ad7a5f5878",
+    "metrics.py": "f91e4f6e3024cc2efc4488f6658049a50d6c26658ef96addfa7181b38920e34f",
+    "models.py": "4d9d3813ee72110bca8d2245292f9494e6a1da6c17aef7194b62e407531762e5",
+    "run.py": "2281c528eab81f17f3553a9593a24c79587d9788c2034e4667275e7e2d6420d6",
+    "stability.py": "2c7be07c86850de4f45a4375c1d4c5c8874fd666a6c3a0344453ac8ae70d19ca"
+  },
+  "dataset": "hillstrom",
+  "development_rows": 51200,
+  "elapsed_seconds": 6.492,
+  "evaluation_events": 1832,
+  "evaluation_rows": 12800,
+  "outcome": "visit",
+  "protocol_sha256": "83582540ad1794091517c5fcbc629c9e3c7573e26d8af0b39d5e47167d1d8033",
+  "seed": 3057319589,
+  "split_seed": 16180,
+  "training_rows": 51200
+}

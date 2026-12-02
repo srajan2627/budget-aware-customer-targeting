@@ -1,0 +1,3 @@
+dataset,outcome,response,uplift,spearman
+hillstrom,spend,response_logistic,t_logistic,0.682196954496
+hillstrom,spend,response_tree,t_tree,0.81414757567

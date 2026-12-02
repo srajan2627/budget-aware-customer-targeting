@@ -1,0 +1,849 @@
+[
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "policy_increment",
+    "model": "response_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "policy_increment",
+    "model": "response_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "policy_increment",
+    "model": "response_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "response_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "response_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "response_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "response_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "response_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "response_logistic",
+    "scope": "action_1"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "response_logistic",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "response_logistic",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "response_logistic",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "response_logistic",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "policy_increment",
+    "model": "t_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "policy_increment",
+    "model": "t_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "policy_increment",
+    "model": "t_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "t_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "t_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "t_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "t_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "t_logistic",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "t_logistic",
+    "scope": "action_1"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "t_logistic",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "t_logistic",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "t_logistic",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "t_logistic",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "policy_increment",
+    "model": "response_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "policy_increment",
+    "model": "response_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "policy_increment",
+    "model": "response_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "response_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "response_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "response_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "response_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "response_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "response_tree",
+    "scope": "action_1"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "response_tree",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "response_tree",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "response_tree",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "response_tree",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "policy_increment",
+    "model": "t_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "policy_increment",
+    "model": "t_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 9539,
+    "metric": "policy_increment",
+    "model": "t_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "t_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "t_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "t_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "t_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "t_tree",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "t_tree",
+    "scope": "action_1"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "t_tree",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "t_tree",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "t_tree",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "t_tree",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 0,
+    "metric": "policy_increment",
+    "model": "s_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 0,
+    "metric": "policy_increment",
+    "model": "s_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 0,
+    "metric": "policy_increment",
+    "model": "s_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "s_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "s_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "s_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "s_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "s_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "s_learner",
+    "scope": "action_1"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "s_learner",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "s_learner",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "s_learner",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "s_learner",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "policy_increment",
+    "model": "class_transformation",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "policy_increment",
+    "model": "class_transformation",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "policy_increment",
+    "model": "class_transformation",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "class_transformation",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "class_transformation",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "class_transformation",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "class_transformation",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "class_transformation",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "class_transformation",
+    "scope": "action_1"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "class_transformation",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "class_transformation",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "class_transformation",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "class_transformation",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "policy_increment",
+    "model": "dr_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "policy_increment",
+    "model": "dr_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "policy_increment",
+    "model": "dr_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "dr_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "dr_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "dr_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "dr_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "dr_learner",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "dr_learner",
+    "scope": "action_1"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "dr_learner",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "dr_learner",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "dr_learner",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "dr_learner",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "policy_increment",
+    "model": "causal_forest",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "policy_increment",
+    "model": "causal_forest",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "policy_increment",
+    "model": "causal_forest",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "causal_forest",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "causal_forest",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "causal_forest",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "causal_forest",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "causal_forest",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "causal_forest",
+    "scope": "action_1"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "causal_forest",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "causal_forest",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "causal_forest",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "causal_forest",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "policy_increment",
+    "model": "ensemble",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "policy_increment",
+    "model": "ensemble",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "policy_increment",
+    "model": "ensemble",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "ensemble",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "ensemble",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "ensemble",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "ensemble",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "ensemble",
+    "scope": "combined"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "AUUC",
+    "model": "ensemble",
+    "scope": "action_1"
+  },
+  {
+    "budget": null,
+    "contacts": null,
+    "metric": "Qini",
+    "model": "ensemble",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "uplift_at_k",
+    "model": "ensemble",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "uplift_at_k",
+    "model": "ensemble",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "uplift_at_k",
+    "model": "ensemble",
+    "scope": "action_1"
+  },
+  {
+    "budget": 0.05,
+    "contacts": 2500,
+    "metric": "policy_increment",
+    "model": "random_action_1",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.1,
+    "contacts": 5000,
+    "metric": "policy_increment",
+    "model": "random_action_1",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.2,
+    "contacts": 10000,
+    "metric": "policy_increment",
+    "model": "random_action_1",
+    "scope": "combined"
+  },
+  {
+    "budget": 0.0,
+    "contacts": 0,
+    "metric": "policy_increment",
+    "model": "no_contact",
+    "scope": "combined"
+  }
+]

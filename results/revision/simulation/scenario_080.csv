@@ -1,0 +1,2 @@
+scenario,dataset,n,budget,control_rate,effect,positive_spend_mean,positive_spend_cv,method,outcome_type,trials,bootstrap_repeats,coverage,coverage_low,coverage_high,zero_width_rate,mean_width,bias,detection,seed,dgp
+80,hillstrom,12800,0.2,0.005,0.2,100,1,percentile_bootstrap,spend,2000,2000,0.912,0.898781243833,0.923639109207,0,0.383050750942,0.000211341691753,0.1005,2632358356,"Zero-inflated Gamma spending; effect raises purchase probability, fixed positive-spend distribution"

@@ -1,0 +1,10 @@
+dataset,outcome,model,fraction_all_action_scores_zero,fraction_no_positive_score,unique_best_scores,best_score_sd,caveat
+criteo,conversion,response_logistic,0,0,49973,0.0255680381679,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+criteo,conversion,t_logistic,0,0.30822,49973,0.0151152410684,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+criteo,conversion,response_tree,0,0,5,0.0177574733541,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+criteo,conversion,t_tree,0,0.1134,19,0.0166748657984,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+criteo,conversion,s_learner,1,1,1,0,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+criteo,conversion,class_transformation,0,0.33776,49973,0.0352921137954,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+criteo,conversion,dr_learner,0,0.97334,5,0.0112618442229,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+criteo,conversion,causal_forest,0,0.4849,13078,0.00335588250648,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.
+criteo,conversion,ensemble,0,0.13146,49973,0.0128399075482,Constant scores make rank correlation undefined; fixed tie-breaking can create perfect list overlap without treatment information.

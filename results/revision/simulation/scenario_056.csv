@@ -1,0 +1,3 @@
+scenario,dataset,n,budget,control_rate,effect,e0,e1,method,trials,bootstrap_repeats,coverage,coverage_low,coverage_high,detection,detection_low,detection_high,zero_width_rate,mean_width,bias,seed,outcome_type,dgp
+56,criteo,50000,0.1,0.04,0.02,0.15,0.85,percentile_bootstrap,2000,2000,0.9445,0.933587193554,0.953708551413,0.6475,0.626297531509,0.668136939543,0,0.00319974235294,6.12156862745e-06,623039352,binary,"Homogeneous selected population, fixed exact-k policy, iid randomized assignments"
+56,criteo,50000,0.1,0.04,0.02,0.15,0.85,bootstrap_bernstein_envelope,2000,2000,1,0.998082952719,1,0.053,0.0440104572058,0.0637033830636,0,0.00714637282785,6.12156862745e-06,623039352,binary,"Homogeneous selected population, fixed exact-k policy, iid randomized assignments"

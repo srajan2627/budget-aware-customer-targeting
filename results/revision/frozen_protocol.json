@@ -1,0 +1,66 @@
+{
+  "alpha": 0.05,
+  "baseline_commit": "e73d961ae6403bb3f6d87f7c6cbf1b9b6139d9cb",
+  "bootstrap_repeats": 2000,
+  "budgets": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "criteo_expected_rows": 13979592,
+  "criteo_outcomes": [
+    "visit",
+    "conversion"
+  ],
+  "criteo_sample_seed": 20261202,
+  "criteo_sample_size": 250000,
+  "ensemble": "Equal-weight average of three predicted treatment effects, recomputed independently within every training resample and permutation. This is a heterogeneous ensemble, not a bagged ensemble.",
+  "ensemble_members": [
+    "t_logistic",
+    "t_tree",
+    "dr_learner"
+  ],
+  "evaluation": "Fixed-score paired ordinary row bootstrap. AUUC is normalized IPW cumulative gain area; Qini is area above its straight-line endpoint reference. Uplift@k is exact-k incremental outcome per selected customer. Also report positive-capped deployment value per eligible customer.",
+  "evaluation_fraction": 0.2,
+  "forest_depth": 5,
+  "forest_min_leaf": 200,
+  "forest_trees": 64,
+  "hillstrom_outcomes": [
+    "visit",
+    "conversion",
+    "spend"
+  ],
+  "inference_scope": "Exploratory reanalysis, not a fresh confirmation. The five splits overlap: their dispersion is sensitivity, not five independent experiments. Permutation references destroy all treatment-outcome association, not only treatment-effect heterogeneity. Nineteen permutations give coarse descriptive reference bands; no strong permutation significance claims.",
+  "intervals": "Report percentile bootstrap intervals and sparse-event flags. For bounded binary scores also report an empirical-Bernstein envelope as a conservative sensitivity interval. Spend bootstrap intervals have no distribution-free coverage guarantee. Simulation measures coverage instead of assuming nominal coverage.",
+  "multiple_comparisons": "Holm adjustment of paired policy comparison p-values within dataset/outcome/split across model and budget contrasts; retain unadjusted effect sizes and pointwise intervals. No winner selection from evaluation results.",
+  "permutation_minimum_p": 0.05,
+  "policy": "One shared contact cap; choose the best active action. Uplift contacts positive scores only. Also report exact-k ranking overlap to separate ranking instability from varying eligibility.",
+  "primary_outcome": "visit",
+  "propensities": {
+    "criteo": [
+      0.15,
+      0.85
+    ],
+    "hillstrom": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ]
+  },
+  "resampling": "Within-treatment bootstrap, never within outcome. Same sampled source rows for all models in each run. Permute labels once at source-row level before resampling; keep the permuted labels fixed across that null's refits.",
+  "revision": "professor-feedback-v1",
+  "seed": 20261202,
+  "simulation_trials": 2000,
+  "split_seeds": [
+    42,
+    1729,
+    31415,
+    27182,
+    16180
+  ],
+  "stability_design": "Visits on all five splits; secondary outcomes on split 42. Every reported stability summary has a matching permutation reference with the same 20 refits.",
+  "tie_seed": 42,
+  "training_cap": 51200,
+  "training_refits": 20,
+  "treatment_permutations": 19
+}

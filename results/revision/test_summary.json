@@ -1,0 +1,9 @@
+{
+  "environment": "Isolated Python 3.12 virtual environment",
+  "failed": 0,
+  "historical_tests": 26,
+  "includes_known_truth_unequal_assignment_model_recovery": true,
+  "new_tests": 14,
+  "passed": 40,
+  "tests_run": 40
+}

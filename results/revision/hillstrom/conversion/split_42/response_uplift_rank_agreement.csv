@@ -1,0 +1,3 @@
+dataset,outcome,response,uplift,spearman
+hillstrom,conversion,response_logistic,t_logistic,0.631409919739
+hillstrom,conversion,response_tree,t_tree,0.689374878911

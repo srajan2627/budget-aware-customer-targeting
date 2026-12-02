@@ -1,0 +1,3 @@
+dataset,outcome,response,uplift,spearman
+criteo,visit,response_logistic,t_logistic,0.706319244887
+criteo,visit,response_tree,t_tree,0.669734174157

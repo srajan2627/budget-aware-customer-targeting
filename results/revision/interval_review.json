@@ -1,0 +1,11 @@
+{
+  "alpha": 0.05,
+  "binary_scenarios_rechecked": 72,
+  "final_sensitivity_method": "two_sided_bernstein_log_4_over_alpha",
+  "original_outputs_preserved": true,
+  "point_estimates_and_bootstrap_intervals_unchanged": true,
+  "reason": "Use alpha/2 for each tail of the one-sided empirical Bernstein inequality, yielding log(4/alpha).",
+  "reviewed_metric_rows": 3745,
+  "scope": "Sensitivity analysis; evaluation-dependent ranks and approximate Criteo propensity still limit universal coverage claims.",
+  "source": "https://arxiv.org/abs/0907.3740"
+}
